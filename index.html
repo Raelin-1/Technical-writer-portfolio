@@ -29,7 +29,7 @@
       <p data-i18n="hero">Based in Portugal. Remote-friendly.<br><br>
        Technical writer with 2 years in software documentation, built on 13+ years of professional writing and RU-EN translation. 
         I turn complex concepts and products into clear, user-friendly guides, release notes and case studies. Experienced in AI-assisted documentation workflows.<br><br>
-        Relocation is negotiable</p>
+        Relocation is negotiable.</p>
     </div>
   </section>
  
@@ -136,10 +136,15 @@
         <img src="img/Stocks.png" alt="Stocks vs CFDs">
         <span class="label">Stocks_vs_CFDs / Explainer</span>
       </button>
+      <button type="button" class="work" data-modal="sample-agent">
+        <img src="img/agent.png" alt="First AI agent guide" onerror="this.remove()">
+        <span class="label">First_AI_Agent / Tutorial</span>
+      </button>
       <button type="button" class="work" data-modal="sample-bonus">
         <img src="img/loc.png" alt="Bonus game rules" onerror="this.remove()">
         <span class="label">Bonus_Game / RU-EN</span>
       </button>
+      
     </div>
     <p class="works-more">
       <a href="docs/Kuliashova A. Technical writer. Samples.pdf" target="_blank" rel="noopener" data-i18n="more">See all samples in PDF <span aria-hidden="true">→</span></a>
@@ -235,6 +240,75 @@
       <p>If leverage was 1:5, you only needed $1000 to open a $5000 position.</p>
     </article>
   </dialog>
+
+  <dialog class="modal" id="sample-agent" aria-labelledby="sample-agent-title">
+  <div class="modal-head">
+    <span class="modal-kind">Tutorial</span>
+    <button type="button" class="modal-close" aria-label="Close">&times;</button>
+  </div>
+  <article class="modal-body">
+    <p class="note"><em>Editor's note: This guide is for people who have never built an AI agent but have basic computer skills, including people with no coding or technical background, such as small business owners, freelancers, or anyone curious about AI.</em></p>
+
+    <h2 id="sample-agent-title">Your first AI agent</h2>
+    <p>To create your first agent, you only need an **** account and an idea. In about 15–20 minutes, you'll go from a blank screen to a published agent you can use and share.</p>
+
+    <h3>Step 1: Getting started</h3>
+    <p>After signing up to ****, you will gain access to the AI Builder, the workspace, and a free model with 1,000 credit points to create your agent. If you don't have a solid idea yet or you simply want to explore the service, try one of the tabs under the main input field (Picture 1).</p>
+    <figure>
+      <img src="img/agent-1.png" alt="Home screen" onerror="this.remove()">
+      <figcaption>Picture 1: Home screen</figcaption>
+    </figure>
+
+    <h3>Step 2: Creating your agent</h3>
+    <p>Whether you provide your own brief via text or voice message, or use the suggested prompt, the Builder opens the workspace and creates a new project.</p>
+    <p>The AI Builder may ask questions to clarify the idea before building, or begin creating an agent from the information you provide. You are the only one who sees the project until you publish it.</p>
+    <p>Use the following tips to explain your idea as fully as possible:</p>
+    <ol>
+      <li><strong>User:</strong> describe who will use the agent (general portrait of the client);</li>
+      <li><strong>Goal:</strong> what should be accomplished by the user (product suggestion, calculation or booking);</li>
+      <li><strong>Data:</strong> supply the necessary information (reference, example, style guide, or business rules if available);</li>
+      <li><strong>Connection:</strong> add required APIs in the left sidebar (don't send the real credentials). You can choose from more than 1,500 apps (Picture 2).</li>
+    </ol>
+        <br>
+    <figure>
+      <img src="img/agent-2.png" alt="Connection tab" onerror="this.remove()">
+      <figcaption>Picture 2: Connection tab</figcaption>
+    </figure>
+    <br>
+    <p><strong>Example. First prompt</strong></p>
+    <p class="formula">Build a pet grooming agent. Recommend grooming services based on the pet, coat, and owner preferences. Explain what is included, show a clear estimate, and arrange a suitable appointment through the connected calendar after confirmation.</p>
+
+    <h3>Step 3: Finishing touches</h3>
+    <p>After the initial prompt, your project will appear in the left sidebar, where you can always find it later.</p>
+    <p>The builder may ask you questions about design, functions, or services that may require additional credit use. Answer in a short and specific manner, and follow the instructions (Picture 3).</p>
+    <p>Review the preview in the right part of the screen. Try the agent as if you were a customer. Specify changes or updates to the builder in plain language, one at a time, if you have any. For example, what should happen if service is unavailable.</p>
+    <figure>
+      <img src="img/agent-3.png" alt="Adding an extra service with credit" onerror="this.remove()">
+      <figcaption>Picture 3: Adding an extra service with credit</figcaption>
+    </figure>
+
+    <h3>Step 4: Publishing</h3>
+    <p>When everything is in order, and you are happy with the result, it is time to publish. Later edits stay in the preview until you publish again. To go live, follow these steps:</p>
+    <ol>
+      <li>Click the <strong>Publish</strong> button in the top right corner (Picture 4).</li>
+      <li>Choose the accessibility of the project: <strong>Public</strong>, <strong>Restricted</strong> (specific emails or domains), or <strong>Private</strong> (only you) (Picture 5).</li>
+      <li>For Public, decide whether visitors must <strong>Sign in</strong> and whether others can <strong>Duplicate</strong> your agent.</li>
+      <li>Click the <strong>Publish now</strong> button to finish the publishing flow and copy the Agent URL.</li>
+      <li>Open the link in a browser window and run one test again.</li>
+    </ol>
+        <br>
+    <figure>
+      <img src="img/agent-4.png" alt="Publishing menu" onerror="this.remove()">
+      <figcaption>Picture 4: Publishing menu</figcaption>
+    </figure>
+    <figure>
+      <img src="img/agent-5.png" alt="Accessibility choices" onerror="this.remove()">
+      <figcaption>Picture 5: Accessibility choices</figcaption>
+    </figure>
+    <br>
+    <p>Congratulations! You have created your first AI agent. If you have more questions, see our documentation.</p>
+  </article>
+</dialog>
  
   <dialog class="modal" id="sample-bonus" aria-labelledby="sample-bonus-title">
     <div class="modal-head">
